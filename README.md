@@ -46,6 +46,8 @@ Here are some ideas to get you started:
 ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white)
 ![RStudio](https://img.shields.io/badge/RStudio-%234285F4.svg?style=for-the-badge&logo=rstudioide&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-%23FFF000.svg?style=for-the-badge&logo=duckdb&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Redash](https://img.shields.io/badge/Redash-FF0000?style=for-the-badge&logo=redash&logoColor=white)
 ![SPSS](https://img.shields.io/badge/SPSS-CC0000?style=for-the-badge&logo=data:image/svg+xml;base64,xxx&logoColor=white)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
@@ -54,6 +56,7 @@ Here are some ideas to get you started:
 ![Ollama](https://img.shields.io/badge/ollama-%23000000.svg?style=for-the-badge&logo=ollama&logoColor=white)
 ![Qwen](https://img.shields.io/badge/Qwen-%236950EF.svg?style=for-the-badge&logo=qwen&logoColor=white)
 ![DeepSeek](https://img.shields.io/badge/DeepSeek-%235786FE.svg?style=for-the-badge&logo=deepseek&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-%23FF4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
@@ -61,9 +64,11 @@ Here are some ideas to get you started:
 
 ---
 ### Проекты
+
 | Название проекта | Описание проекта | Стек |
 |---|---|---|
-| [Анализ данных бразильского маркетплейса Olist Store](https://github.com/a-bulychev/marketplace_olist_brazilian_ecommerce) | Определение наличия product/market fit. Оценка месячного Retention. Определение метрик для максимизации прибыли. Приоритизация гипотез по фреймворку ICE | Python, Pandas, NumPy, Seaborn, Plotly, Matplotlib  |
+| [AI Text-to-SQL на русском для Olist](https://github.com/a-bulychev/olist_text_to_sql) | Разработка End-to-End AI-пайплайна для перевода вопросов на естественном русском языке в SQL-запросы. Использование локальной LLM (Qwen2.5-Coder), Few-Shot промптинга и словаря данных для точности. Встроенная валидация безопасности (только SELECT) и выполнение запросов в DuckDB. Интерактивный интерфейс на Streamlit | Python, Ollama, Qwen2.5, DuckDB, Streamlit, Prompt Engineering, Few-Shot Learning |
+| [Анализ данных бразильского маркетплейса Olist Store](https://github.com/a-bulychev/marketplace_olist_brazilian_ecommerce) | Определение наличия product/market fit. Оценка месячного Retention. Определение метрик для максимизации прибыли. Приоритизация гипотез по фреймворку ICE | Python, Pandas, NumPy, Seaborn, Plotly, Matplotlib |
 | [Анализ данных мобильной игры Plants & Gardens](https://github.com/a-bulychev/plants_and_gardens) | Написание функции для расчёта Retention по дням от даты регистрации. Анализ результатов A/B-теста: "Китовая" vs "Массовая" модель. Применение z-теста и bootstrap. Определение метрик для оценки тематического события | Python, Pandas, NumPy, Seaborn, Matplotlib, SciPy, Statsmodels |
 
 
